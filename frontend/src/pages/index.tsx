@@ -1,13 +1,21 @@
 import Link from 'next/link';
 import styles from '../styles/Home.module.css';
 
+import {
+  Box,
+  Grid,
+  Heading,
+  Text
+} from "@chakra-ui/react";
+
 // TODO(nubby): Add this in dedicated layout.
 import Banner from "../components/Banner";
+import GridButton from "../components/ui/buttons";
 
 export default function Home() {
   return (
     <div>
-      <Banner />
+      <Banner pageName="Home" />
       <main>
         <h1 className={styles.title}>
           Jake Lee&apos;s Portfolio
@@ -18,13 +26,8 @@ export default function Home() {
         </p>
 
         <div className={styles.grid}>
-          <Link href="/formando" className={styles.card} as="a">
-            <h3>Formando &rarr;</h3>
-            <p>Solve the riddle of Formando to unlock your prize! Written in TypeScript.</p>
-          </Link>
-          <Link href="/sandbox" className={styles.card} as="a">
-            <h3>Sandbox &rarr;</h3>
-            <p>Testing playground.</p>
+          <Link href="/formando" key="formando" className={styles.card}>
+            Formando &rarr;
           </Link>
         </div>
       </main>
@@ -102,3 +105,10 @@ export default function Home() {
     </div>
   );
 }
+
+  /*
+          <Link href="/sandbox" className={styles.card} as="a">
+            <Heading>Sandbox &rarr;</Heading>
+            <Box>Testing playground.</Box>
+          </Link>
+  */
