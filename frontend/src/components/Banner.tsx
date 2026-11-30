@@ -27,7 +27,7 @@ function Banner() {
       >
         <Grid
           templateAreas={`"icon title"`}
-          gridTemplateColumns={'50px 200px'}
+          gridTemplateColumns={'50px 250px'}
         >
           <GridItem area={'icon'}>
             <Image
@@ -37,13 +37,14 @@ function Banner() {
               width={50}
             />
           </GridItem>
-          <GridItem area={'title'}> 
+          <GridItem area={'title'} paddingLeft="4"> 
             <NextLink passHref href={'/'}>
               <Heading
+                alt="Home"
                 cursor='pointer'
                 size='2xl'
               >
-                Welcome!
+                Home 
               </Heading>
             </NextLink>
           </GridItem>
