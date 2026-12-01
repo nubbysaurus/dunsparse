@@ -130,10 +130,9 @@
 
 .grid {
   display: flex;
-  align-items: left;
+  align-items: start;
   justify-content: center;
   flex-wrap: wrap;
-  max-width: 800px;
   margin-top: 1rem;
   margin-bottom: 1rem;
 }
