@@ -13,26 +13,34 @@ import styles from '../../styles/Home.module.css';
  * change color and gain a shadow when a user hovers over it.
  *
  * Args:
- *  href        -
- *  title       -
- *  description - 
+ *  title       - Used to create an HREF.
+ *  description - Appears on button.
  */
 type GridButtonProps = {
-  href: string;
   title: string;
   description: string;
 };
 
 function GridButton({
-  href,
   title,
   description = ""
 }: GridButtonProps) {
+  // Link formatting based on title.
+  var projHref: string = "/projects/" + title;
+  let projectButtonStyle: string = styles.card;
+  if (title === "dunsparce") {
+    projectButtonStyle = styles.carddunsparce;
+  } else if (title === "loudred") {
+    projectButtonStyle = styles.cardloudred;
+  }
+
+  // Custom button formatting based on project.
+  
   return (
     <a
-      className={styles.card}
+      className={projectButtonStyle}
       key={title}
-      href={href}
+      href={projHref}
     >
       <h3>{title}</h3>
       <p>{description}</p>

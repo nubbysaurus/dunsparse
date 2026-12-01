@@ -102,22 +102,45 @@
   padding: 2px 25px 2px;
 }
 
+.subtitle {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  font-weight: 300;
+  font-family: inherit;
+  padding: 2px 25px 2px;
+}
+
 .description {
   line-height: 1.5;
   font-size: 1.5rem;
 }
 
+.list {
+  font-size: 1.5rem;
+}
+
+.listitem {
+  font-size: inherit;
+  padding: 2px 35px 2px;
+}
+.listitem::before {
+  content: "\2610\ ";
+}
+
 .grid {
   display: flex;
-  align-items: left;
+  align-items: start;
   justify-content: center;
   flex-wrap: wrap;
-
-  max-width: 800px;
   margin-top: 1rem;
   margin-bottom: 1rem;
 }
 
+/* Card defs. */
+/**
+ * TODO: Split this into hierarchical styles.
+ */
 .card {
   margin: 1rem;
   display: block;
@@ -133,22 +156,89 @@
     color 0.15s ease,
     border-color 0.15s ease;
 }
-
 .card:hover,
 .card:focus,
 .card:active {
   color: #0070f3;
   border-color: #0070f3;
 }
-
 .card h3 {
   margin: 0 0 1rem 0;
   font-size: 1.5rem;
   text-decoration: underline;
   font-weight: 600;
 }
-
 .card p {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+/* dunsparce	*/
+.carddunsparce {
+  margin: 1rem;
+  display: block;
+  flex-basis: 45%;
+  padding: 1.5rem;
+  text-align: center;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  max-width: 50%;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+.carddunsparce:hover,
+.carddunsparce:focus,
+.carddunsparce:active {
+  color: #5ca8b0;
+  border-color: #ffffff;
+  background-color: #ede176;
+}
+.carddunsparce h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  text-decoration: underline;
+  font-weight: 600;
+}
+.carddunsparce p {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+/* loudred	*/
+.cardloudred {
+  margin: 1rem;
+  display: block;
+  flex-basis: 45%;
+  padding: 1.5rem;
+  text-align: center;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  max-width: 50%;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+.cardloudred:hover,
+.cardloudred:focus,
+.cardloudred:active {
+  color: #d9adc1;
+  border-color: #ffffff;
+  background-color: #898ab9;
+}
+.cardloudred h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  text-decoration: underline;
+  font-weight: 600;
+}
+.cardloudred p {
   margin: 0;
   font-size: 1.25rem;
   line-height: 1.5;

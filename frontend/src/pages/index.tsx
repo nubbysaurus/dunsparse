@@ -12,8 +12,10 @@ import {
 import Banner from "../components/Banner";
 import GridButton from "../components/Buttons/GridButton";
 
+
 export default function Home() {
   var bassAmpDesc = "Bass amp and DJ controller mods for better performances.";
+  var siteDesc = "This website!";
   return (
     <div className={styles.body}>
       <Banner pageName="Home" />
@@ -34,11 +36,16 @@ export default function Home() {
         <h1 className={styles.title}>
           Projects
         </h1>
-        <GridButton
-          href="/loudred"
-          title="loudred"
-          description={bassAmpDesc}
-        />
+        <Box className={styles.grid}>
+          <GridButton
+            title="dunsparce"
+            description={siteDesc}
+          />
+          <GridButton
+            title="loudred"
+            description={bassAmpDesc}
+          />
+        </Box>
       </main>
 
       <footer className={styles.footer}>
@@ -48,9 +55,3 @@ export default function Home() {
   );
 }
 
-  /*
-          <Link href="/sandbox" className={styles.card} as="a">
-            <Heading>Sandbox &rarr;</Heading>
-            <Box>Testing playground.</Box>
-          </Link>
-  */
