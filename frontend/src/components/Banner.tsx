@@ -47,30 +47,33 @@ function Banner({
         alignItems='center'
         justifyContent='center'
         minWidth='max-content'
+        fontFamily="inherit"
         p='5'
       >
         <Grid
           templateAreas={`"icon title"`}
-          gridTemplateColumns={'50px 500px'}
+          gridTemplateColumns={'50px'}
+          fontFamily="inherit"
         >
           <GridItem area={'icon'}>
-            <Image
-              alt="Welcome!"
-              src={ravenPic}
-              height={50}
-              width={50}
-            />
-          </GridItem>
-          <GridItem area={'title'} paddingLeft="4"> 
             <NextLink passHref href={'/'}>
-              <Heading
-                alt="{pageName}"
-                cursor='pointer'
-                size='2xl'
-              >
-                Sagebrush &ndash; {pageName}
-              </Heading>
+              <Image
+                alt="Welcome!"
+                src={ravenPic}
+                height={50}
+                width={50}
+              />
             </NextLink>
+          </GridItem>
+          <GridItem area={"title"} paddingLeft="4" fontStyle="inherit">
+            <Heading
+              alt="{pageName}"
+              cursor="pointer"
+              size="2xl"
+              fontFamily="inherit"
+            >
+              Sagebrush &ndash; {pageName}
+            </Heading>
           </GridItem>
         </Grid>
         <Spacer />

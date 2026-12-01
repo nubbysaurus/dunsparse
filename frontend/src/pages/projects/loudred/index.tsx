@@ -13,7 +13,7 @@ import Banner from "../../../components/Banner";
 
 export default function Home() {
   var bassAmpDesc = "Bass amp and DJ controller mods for better performances.";
-  let dateTime = new Date();
+  const dateTime = new Date();
   return (
     <div className={styles.body}>
       <Banner pageName="Projects: loudred" />

@@ -25,10 +25,20 @@ function GridButton({
   title,
   description = ""
 }: GridButtonProps) {
+  // Link formatting based on title.
   var projHref: string = "/projects/" + title;
+  let projectButtonStyle: string = styles.card;
+  if (title === "dunsparce") {
+    projectButtonStyle = styles.carddunsparce;
+  } else if (title === "loudred") {
+    projectButtonStyle = styles.cardloudred;
+  }
+
+  // Custom button formatting based on project.
+  
   return (
     <a
-      className={styles.card}
+      className={projectButtonStyle}
       key={title}
       href={projHref}
     >
