@@ -51,7 +51,7 @@ function Banner({
       >
         <Grid
           templateAreas={`"icon title"`}
-          gridTemplateColumns={'50px 250px'}
+          gridTemplateColumns={'50px 500px'}
         >
           <GridItem area={'icon'}>
             <Image
@@ -68,7 +68,7 @@ function Banner({
                 cursor='pointer'
                 size='2xl'
               >
-                {pageName}
+                Sagebrush &ndash; {pageName}
               </Heading>
             </NextLink>
           </GridItem>
