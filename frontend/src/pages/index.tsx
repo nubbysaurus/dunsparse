@@ -32,6 +32,9 @@ export default function Home() {
         <p className={styles.description}>
           Also, we sell coffee.
         </p>
+        <p className={styles.description}>
+          For more information on Jake's background and experience, visit <a className={styles.link} href="/about">this link</a>.
+        </p>
 
         <h1 className={styles.title}>
           Projects
@@ -46,6 +49,7 @@ export default function Home() {
             description={bassAmpDesc}
           />
         </Box>
+
       </main>
 
       <footer className={styles.footer}>

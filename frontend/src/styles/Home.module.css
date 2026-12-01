@@ -65,6 +65,11 @@
     monospace;
 }
 
+.link {
+  text-decoration: underline;
+  color: blue;
+}
+
 .container {
   min-height: 100vh;
   padding: 0 0.5rem;

@@ -1,0 +1,30 @@
+import Link from 'next/link';
+import styles from '../../styles/Home.module.css';
+
+import {
+  Box,
+  Grid,
+  Heading,
+  Text
+} from "@chakra-ui/react";
+
+import Banner from "../../components/Banner";
+
+export default function Home() {
+  return (
+    <div className={styles.body}>
+      <Banner pageName="About Jake" />
+      <main>
+        <h1 className={styles.title}>
+          Jake ("nubby") Lee
+        </h1>
+
+      </main>
+
+      <footer className={styles.footer}>
+        )  0 o .
+      </footer>
+    </div>
+  );
+}
+
