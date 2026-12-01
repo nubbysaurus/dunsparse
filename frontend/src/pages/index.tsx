@@ -18,7 +18,7 @@ export default function Home() {
     <div className={styles.body}>
       <Banner pageName="Home" />
       <main>
-        <h1 className={styles.title} textAlign="start">
+        <h1 className={styles.title}>
           About Us
         </h1>
 
@@ -31,7 +31,7 @@ export default function Home() {
           Also, we sell coffee.
         </p>
 
-        <h1 className={styles.title} textAlign="start">
+        <h1 className={styles.title}>
           Projects
         </h1>
         <GridButton
