@@ -13,26 +13,24 @@ import styles from '../../styles/Home.module.css';
  * change color and gain a shadow when a user hovers over it.
  *
  * Args:
- *  href        -
- *  title       -
- *  description - 
+ *  title       - Used to create an HREF.
+ *  description - Appears on button.
  */
 type GridButtonProps = {
-  href: string;
   title: string;
   description: string;
 };
 
 function GridButton({
-  href,
   title,
   description = ""
 }: GridButtonProps) {
+  var projHref: string = "/projects/" + title;
   return (
     <a
       className={styles.card}
       key={title}
-      href={href}
+      href={projHref}
     >
       <h3>{title}</h3>
       <p>{description}</p>

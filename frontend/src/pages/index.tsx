@@ -35,7 +35,6 @@ export default function Home() {
           Projects
         </h1>
         <GridButton
-          href="/loudred"
           title="loudred"
           description={bassAmpDesc}
         />
