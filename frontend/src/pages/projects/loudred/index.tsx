@@ -35,9 +35,11 @@ export default function Home() {
         <p className={styles.description}>
           These are as follows:
         </p>
-        <ul>
-          <li>Add tamper to stereo channel on amplifier.</li>
-          <li>Remove occasional distortion in controller.</li>
+        <ul className={styles.list}>
+          <li className={styles.listitem}>Add tamper to stereo channel on amplifier.</li>
+          <li className={styles.listitem}>Remove occasional distortion in controller.</li>
+          <li className={styles.listitem}>Modify hardware interface for ease of use.</li>
+          <li className={styles.listitem}>Add smart track recommendations to Mixxx interface.</li>
         </ul>
       </main>
 
@@ -48,9 +50,3 @@ export default function Home() {
   );
 }
 
-  /*
-          <Link href="/sandbox" className={styles.card} as="a">
-            <Heading>Sandbox &rarr;</Heading>
-            <Box>Testing playground.</Box>
-          </Link>
-  */

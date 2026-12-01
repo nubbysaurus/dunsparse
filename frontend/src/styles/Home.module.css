@@ -116,12 +116,23 @@
   font-size: 1.5rem;
 }
 
+.list {
+  font-size: 1.5rem;
+}
+
+.listitem {
+  font-size: inherit;
+  padding: 2px 35px 2px;
+}
+.listitem::before {
+  content: "\2610\ ";
+}
+
 .grid {
   display: flex;
   align-items: left;
   justify-content: center;
   flex-wrap: wrap;
-
   max-width: 800px;
   margin-top: 1rem;
   margin-bottom: 1rem;
