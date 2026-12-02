@@ -18,7 +18,12 @@ export default function Home() {
         <h1 className={styles.title}>
           Jake ("nubby") Lee
         </h1>
-
+        <p className={styles.description}>
+          GitHub: <a className={styles.link} href="https://github.com/nubbysaurus">nubbysaurus</a>
+        </p>
+        <p className={styles.description}>
+          LinkedIn: <a className={styles.link} href="https://www.linkedin.com/in/jake-lee-23875162/">Jake (nubby) Lee</a>
+        </p>
       </main>
 
       <footer className={styles.footer}>
