@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Suspense, useState } from 'react';
 import styles from '../../styles/Home.module.css';
 //import greenThumbPDF from "../../public/GreenThumb.pdf";
+//import resumePDF from "../../public/Resume.pdf";
 
 import {
   Box,
@@ -12,10 +13,9 @@ import {
 
 import Banner from "../../components/Banner";
 
-const maxWidth = 800;
 
-export default function Home() {
-
+function Home() {
+  // Begin query for backend info.
   return (
     <div className={styles.body}>
       <Banner pageName="About Jake" />
@@ -44,3 +44,4 @@ export default function Home() {
   );
 }
 
+export default Home;
