@@ -13,7 +13,8 @@ import Banner from "../../../components/Banner";
 
 export default function Home() {
   var bassAmpDesc = "Bass amp and DJ controller mods for better performances.";
-  const dateTime = new Date();
+  //const dateTime = new Date();
+  const dateTimeStr = "_";  // TODO
   return (
     <div className={styles.body}>
       <Banner pageName="Projects: loudred" />
@@ -21,7 +22,7 @@ export default function Home() {
         <h1 className={styles.title}>
           Problem Statement
         </h1>
-        <h4 className={styles.subtitle}>by Jake Lee; edited {dateTime.toLocaleString()}.</h4>
+        <h4 className={styles.subtitle}>by Jake Lee; edited {dateTimeStr}.</h4>
 
         <p className={styles.description}>
           Since both DJing and engineering are fun, I am always thinking about cool ways to combine the two.

@@ -11,7 +11,8 @@ import {
 import Banner from "../../../components/Banner";
 
 export default function Home() {
-  const dateTime = new Date();
+  //const dateTime = new Date();
+  const dateTimeStr = "_"; // TODO
   return (
     <div className={styles.body}>
       <Banner pageName="Projects: dunsparce" />
@@ -19,7 +20,7 @@ export default function Home() {
         <h1 className={styles.title}>
           Problem Statement
         </h1>
-        <h4 className={styles.subtitle}>by Jake Lee; edited {dateTime.toLocaleString()}.</h4>
+        <h4 className={styles.subtitle}>by Jake Lee; edited {dateTimeStr}.</h4>
 
         <p className={styles.description}>
           Building a website is easy these days using any number of free or affordable tools, but resulting websites are often brittle and lack customizability.
